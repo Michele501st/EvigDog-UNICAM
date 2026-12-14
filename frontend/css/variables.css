@@ -1,0 +1,114 @@
+/* Variabili globali di stile: colori, font, spaziature e reset di base */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,200..800;1,9..40,300..600&display=swap');
+
+:root {
+  /* Colori principali */
+  --bg-darkest: #2F1505;
+  --bg-brown: #3D1C08;
+
+  --accent-gold: #EDCD91;
+  --accent-gold-strong: #C9A84C;
+  --accent-gold-soft: #C8A96E;
+  --accent-terracotta: #A8592B;
+
+  --text-cream: #F5ECD7;
+  --text-beige: #C4B49A;
+  --text-muted-light: rgba(245, 236, 215, 0.58);
+
+  --border-gold-subtle: rgba(237, 205, 145, 0.14);
+  --border-gold-medium: rgba(237, 205, 145, 0.25);
+
+  /* Font */
+  --font-main: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Dimensioni e spaziature */
+  --max-width: 1440px;
+  --content-width: 1320px;
+  --section-pad-y: 96px;
+  --section-pad-x: 64px;
+  --header-height: 70.75px;
+
+  /* Transizioni */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 0.2s ease;
+  --transition-med: 0.35s var(--ease-out);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--header-height);
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-darkest);
+  color: var(--text-cream);
+  line-height: 1.5;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast), opacity var(--transition-fast);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0 var(--section-pad-x);
+}
+
+.text-terracotta {
+  color: var(--accent-terracotta);
+}
+
+.text-gold {
+  color: var(--accent-gold);
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --section-pad-y: 72px;
+    --section-pad-x: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-pad-y: 56px;
+    --section-pad-x: 20px;
+    --header-height: 62px;
+  }
+}
