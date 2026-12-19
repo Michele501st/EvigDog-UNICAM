@@ -44,7 +44,7 @@ flowchart LR
 
 ## 3. Configurazione e Avvio Rapido
 
-Prima di avviare, crea il file `.env` partendo dal template:
+Il file `.env` viene creato prima di avviare, partendo partendo dal template:
 
 ```bash
 cp .env.example .env
